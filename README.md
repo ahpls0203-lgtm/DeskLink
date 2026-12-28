@@ -1,5 +1,11 @@
 # DeskLink
 
+[下载 Apple 芯片版 DMG](https://github.com/ahpls0203-lgtm/DeskLink/releases/download/v1.1.3/DeskLink-1.1.3-macOS-arm64.dmg) · [图文安装与使用教程](docs/Install.zh-CN.md) · [更新说明](https://github.com/ahpls0203-lgtm/DeskLink/releases/tag/v1.1.3) · [SHA-256](https://github.com/ahpls0203-lgtm/DeskLink/releases/download/v1.1.3/SHA256SUMS.txt)
+
+macOS 13+，已内置 Python、蓝牙依赖和 smartctl。请先核对硬件清单，新配置默认暂停自动控制。 本机签名，未经 Apple 公证。
+
+DMG 使用的构建源码见 [Packaging-Source.zip](https://github.com/ahpls0203-lgtm/DeskLink/releases/download/v1.1.3/Packaging-Source.zip)。下文的源码构建步骤针对原版本。
+
 一个把桌面散热和麦克风充电放进 macOS 菜单栏的小工具。点开菜单，可以同时看到外置 SSD 的温度、黑鲨散热器状态、DJI Mic Mini 电量和酷态科充电器各端口的功率。
 
 <img src="assets/preview.png" width="320" alt="用模拟读数绘制的菜单预览">
